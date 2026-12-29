@@ -5,7 +5,7 @@ Myung-Kyu Yi, Research Professor
 - 222, Wangsimni-ro, Seongdong-gu, Seoul, 04763, South Korea. 
 
 - Email: kainos14@hanyang.ac.kr
-- [Lecture](https://www.youtube.com/@DeepForAll)
+- [Lecture : https://www.youtube.com/@DeepForAll](https://www.youtube.com/@DeepForAll)
 ----------------------------------------------------------------
 
 Publications
